@@ -1,0 +1,33 @@
+body{
+    background-color:beige;
+    text-align: center;
+}
+
+form{
+    /* display: flex; */
+    background-color: lightcoral;
+    height: 100px;
+    width: 300px;
+    margin: auto;
+    justify-content: left;
+}
+
+div{
+    text-align: left;
+    background-color: lightgreen;
+    width: 300px;
+    height: auto;
+    margin: auto;
+}
+
+
+
+
+li{
+    list-style-type: square;
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    list-style-type: circle;
+}
